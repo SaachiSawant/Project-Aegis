@@ -1,0 +1,20 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.vscode/
+
+# Generated artifacts
+models/
+reports/
+test_output/
+uploads/
+ml/dataset.csv
+ml/model.pkl
+
+# OS files
+.DS_Store
+Thumbs.db
